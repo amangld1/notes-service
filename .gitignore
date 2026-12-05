@@ -5,3 +5,10 @@ venv/
 .env
 .pytest_cache/
 .DS_Store
+
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+*.tfplan
+crash.log
